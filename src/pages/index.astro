@@ -12,6 +12,8 @@ import {
   homeSeo,
   reasons,
   requirements,
+  useCases,
+  websiteUpdate,
 } from '../data/home';
 import { faqPageJsonLd, softwareApplicationJsonLd } from '../data/seo';
 import { site } from '../data/site';
@@ -50,7 +52,33 @@ import { site } from '../data/site';
     </div>
   </section>
 
-  <section class="band" id="benefits" aria-labelledby="benefits-heading">
+  <section class="band" id={websiteUpdate.id} aria-labelledby="website-update-heading">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">{websiteUpdate.eyebrow}</p>
+        <h2 id="website-update-heading">{websiteUpdate.h2}</h2>
+        <p>
+          <time datetime={websiteUpdate.dateIso}>{websiteUpdate.dateLabel}</time>
+        </p>
+        <p>{websiteUpdate.intro}</p>
+      </div>
+      <div class="surface update-card">
+        <ul class="update-list">
+          {websiteUpdate.bullets.map((item) => <li>{item}</li>)}
+        </ul>
+        <p class="section-copy">{websiteUpdate.reviewNote}</p>
+        <div class="cta-row">
+          <CtaLink
+            variant="secondary"
+            href={websiteUpdate.statusHref}
+            label={websiteUpdate.statusLinkLabel}
+          />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band band--raised" id="benefits" aria-labelledby="benefits-heading">
     <div class="container">
       <div class="section-head">
         <p class="eyebrow">At a glance</p>
@@ -62,6 +90,11 @@ import { site } from '../data/site';
             <article class="surface card">
               <h3>{item.title}</h3>
               <p>{item.body}</p>
+              {'href' in item && item.href ? (
+                <p class="card-link">
+                  <a href={item.href}>{item.linkLabel}</a>
+                </p>
+              ) : null}
             </article>
           ))
         }
@@ -123,6 +156,29 @@ import { site } from '../data/site';
     ))
   }
 
+  <section class="band" id="battles" aria-labelledby="battles-heading">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Modes</p>
+        <h2 id="battles-heading">Where these features help</h2>
+        <p>
+          The same license covers the combined-arms loop. Use the modules that fit
+          the map and vehicle you are actually playing.
+        </p>
+      </div>
+      <div class="reason-grid">
+        {
+          useCases.map((item) => (
+            <article class="surface card">
+              <h3>{item.title}</h3>
+              <p>{item.body}</p>
+            </article>
+          ))
+        }
+      </div>
+    </div>
+  </section>
+
   <section class="band band--raised" id="why" aria-labelledby="why-heading">
     <div class="container">
       <div class="section-head">
@@ -174,9 +230,9 @@ import { site } from '../data/site';
         <p class="eyebrow">Requirements</p>
         <h2 id="compatibility-heading">Compatibility</h2>
         <p class="section-copy">
-          War Thunder Hacks supports War Thunder on PC and consoles. Keyboard, mouse,
-          and console controllers are all supported. Use the current license with
-          the official client.
+          War Thunder Hacks supports War Thunder on Windows PC, PlayStation, and
+          Xbox. Keyboard, mouse, and console controllers are supported. Use the
+          current license with the official client.
         </p>
       </div>
       <table>
@@ -221,7 +277,8 @@ import { site } from '../data/site';
       <h2 id="close-heading">Get the overlay</h2>
       <p>
         One license for ESP, targeting, radar, and wallhack. Undetected, unbanned,
-        and safe for the Windows client.
+        and safe for War Thunder on Windows PC, PlayStation, and Xbox. Check status
+        after a patch, then play.
       </p>
       <CtaLink />
     </div>
@@ -323,6 +380,29 @@ import { site } from '../data/site';
   .section-copy {
     margin-top: var(--space-3);
     color: var(--color-text-muted);
+  }
+
+  .update-card {
+    padding: var(--space-5);
+    max-width: 46rem;
+  }
+
+  .update-list {
+    display: grid;
+    gap: var(--space-3);
+    margin: 0;
+    padding-inline-start: 1.25rem;
+    color: var(--color-text-muted);
+  }
+
+  .card-link {
+    margin-top: var(--space-4);
+  }
+
+  .card-link a {
+    color: var(--color-accent);
+    font-size: var(--text-sm);
+    font-weight: var(--weight-semibold);
   }
 
   .split {

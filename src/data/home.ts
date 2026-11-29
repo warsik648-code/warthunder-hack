@@ -1,7 +1,7 @@
 export const homeSeo = {
-  title: 'War Thunder Cheats | ESP, Aimbot & Radar | War Thunder Hacks',
+  title: 'War Thunder Cheats with ESP, Aimbot & Radar',
   description:
-    'War Thunder Hacks: War Thunder cheats with configurable ESP, aimbot, and radar. Tune overlay features for PC and consoles.',
+    'War Thunder Hacks is cheat software for War Thunder with configurable ESP, aimbot, radar, and wallhack. Check features, compatibility, and how access works before you buy.',
 };
 
 export const homeHero = {
@@ -15,10 +15,33 @@ export const homeHero = {
   secondaryCta: 'View Features',
 } as const;
 
+export const websiteUpdate = {
+  id: 'website-update',
+  eyebrow: 'Maintenance',
+  h2: 'Latest Website Update',
+  dateIso: '2026-11-29',
+  dateLabel: 'November 29, 2026',
+  intro:
+    'This note documents a website and documentation update published on November 29, 2026. It is about the pages you are reading — not a claim that the game client or cheat build changed on this date.',
+  bullets: [
+    'Clarified product copy so features, purchase steps, and compatibility read more consistently across the page.',
+    'Softened repetitive marketing phrasing and removed FAQ wording that existed only to chase search variations.',
+    'Replaced automatic “today” date stamps on the status page with fixed, editorial maintenance notes.',
+    'Reviewed titles, descriptions, and structured data so they match the visible content.',
+    'Kept purchase destinations and tracking parameters unchanged.',
+  ],
+  reviewNote:
+    'We review these pages when product wording, status process, or site structure needs an honest update. Dates on this site change only when the published text changes.',
+  statusLinkLabel: 'Check current undetected status',
+  statusHref: '/undetected/',
+} as const;
+
 export const benefits = [
   {
-    title: 'Undetected, unbanned, and safe',
-    body: 'Status is treated as a product requirement. War Thunder Hacks is offered as undetected, unbanned, and safe War Thunder cheat software for PC and consoles.',
+    title: 'Status before you queue',
+    body: 'War Thunder Hacks is offered as undetected, unbanned, and safe for the live client. Check the status page after a patch before you battle.',
+    href: '/undetected/',
+    linkLabel: 'Open undetected status',
   },
   {
     title: 'Configurable overlay features',
@@ -112,8 +135,8 @@ export const useCases = [
 
 export const reasons = [
   {
-    title: 'Undetected, unbanned, and safe',
-    body: 'War Thunder Hacks is built and maintained as undetected, unbanned, and safe War Thunder cheat software. Status is treated as a product requirement, not a slogan on the checkout page.',
+    title: 'Built around live status',
+    body: 'Detection risk changes after client, BattlEye, or Viking updates. Treat the status page as part of the product workflow, not a checkout slogan.',
   },
   {
     title: 'One license, full cheat features',
@@ -124,23 +147,23 @@ export const reasons = [
     body: 'When War Thunder ships a client change, War Thunder Hacks is rebuilt to match. You should not have to hunt a new injector or a random forum build every Monday.',
   },
   {
-    title: 'Direct checkout and support',
+    title: 'Digital delivery after checkout',
     body: 'Access is digital. After payment you receive license details and can write support with order context if setup does not match the current client.',
   },
 ] as const;
 
 export const requirements = [
-  { label: 'Platform', value: 'PC and consoles' },
+  { label: 'Platform', value: 'Windows PC, PlayStation, and Xbox' },
   { label: 'Game', value: 'Official War Thunder client' },
   { label: 'Modes', value: 'Ground, air, and naval battles' },
   { label: 'Input', value: 'Keyboard, mouse, and console controllers' },
-  { label: 'Status', value: 'Undetected, unbanned, and safe' },
+  { label: 'Status', value: 'Check /undetected/ before you queue' },
 ] as const;
 
 export const accessSteps = [
   {
     title: 'Choose access',
-    body: 'Open checkout from Get Access. One purchase covers the cheat features listed on this page.',
+    body: 'Open checkout from Buy Now. One purchase covers the cheat features listed on this page.',
   },
   {
     title: 'Receive the license',
@@ -156,17 +179,12 @@ export const faqs = [
   {
     question: 'What is War Thunder Hacks?',
     answer:
-      'War Thunder Hacks is War Thunder cheat software for PC and consoles. It is a single overlay suite with ESP, aimbot, radar, and wallhack, positioned as undetected, unbanned, and safe for the live game client.',
-  },
-  {
-    question: 'Is this War Thunder cheats or War Thunder hacks?',
-    answer:
-      'People search both phrases. War Thunder Hacks is the same product either way: a maintained cheat overlay for War Thunder, not a separate “hacks” edition. The modules are ESP, aimbot, radar, and wallhack.',
+      'War Thunder Hacks is War Thunder cheat software for PC and consoles. It is a single overlay suite with ESP, aimbot, radar, and wallhack for the live game client.',
   },
   {
     question: 'Does War Thunder Hacks include ESP, aimbot, radar, and wallhack?',
     answer:
-      'Yes. Those four War Thunder cheat features are included in the license. You toggle what you want per session; you do not buy each module separately.',
+      'Yes. Those four features are included in the license. You toggle what you want per session; you do not buy each module separately.',
   },
   {
     question: 'Does it work in ground, air, and naval battles?',
@@ -174,18 +192,18 @@ export const faqs = [
       'Yes. War Thunder Hacks is built around War Thunder’s combined arms flow — tanks, aircraft, and ships — rather than a single vehicle class.',
   },
   {
-    question: 'Is War Thunder Hacks undetected, unbanned, and safe?',
+    question: 'How should I treat undetected status?',
     answer:
-      'Yes. War Thunder Hacks is offered as undetected, unbanned, and safe War Thunder cheats. Use the current build, follow the setup notes that ship with your license, and avoid mixing unknown third-party tools with it.',
+      'War Thunder Hacks is offered as undetected, unbanned, and safe when status is green. Use the current build, follow the setup notes that ship with your license, check the status page after a patch, and avoid mixing unknown third-party tools with it.',
   },
   {
     question: 'What are the system requirements?',
     answer:
-      'PC and consoles, including PlayStation and Xbox, plus the official War Thunder client. Keyboard, mouse, and console controllers are supported.',
+      'Windows PC, PlayStation, and Xbox, plus the official War Thunder client. Keyboard, mouse, and console controllers are supported.',
   },
   {
     question: 'How do I get access?',
     answer:
-      'Use Get Access to complete checkout. License details are delivered digitally after payment is confirmed. Then run War Thunder Hacks and start War Thunder.',
+      'Use Buy Now to complete checkout. License details are delivered digitally after payment is confirmed. Then run War Thunder Hacks and start War Thunder.',
   },
 ] as const;

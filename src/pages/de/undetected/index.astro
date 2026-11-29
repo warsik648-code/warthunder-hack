@@ -1,10 +1,10 @@
 ---
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import CtaLink from '../../../components/CtaLink.astro';
-import UpdatedAsOf from '../../../components/UpdatedAsOf.astro';
 import {
   currentStatusDe,
   statusChromeDe,
+  statusLastReviewedDe,
   statusNotesDe,
   statusPageDe,
   statusRulesDe,
@@ -41,7 +41,9 @@ const breadcrumbs = [
           <span>{statusChromeDe.statusPrefix} {currentStatusDe.label}</span>
         </p>
         <p class="status-play">{currentStatusDe.playLine}</p>
-        <UpdatedAsOf locale="de" />
+        <p class="status-reviewed">
+          <time datetime={statusLastReviewedDe.iso}>{statusLastReviewedDe.label}</time>
+        </p>
       </div>
     </div>
   </section>
@@ -57,6 +59,9 @@ const breadcrumbs = [
           statusNotesDe.map((note) => (
             <article class="surface card">
               <h3>{note.title}</h3>
+              <p class="note-date">
+                <time datetime={note.dateIso}>{note.dateLabel}</time>
+              </p>
               <p>{note.body}</p>
             </article>
           ))
@@ -101,8 +106,20 @@ const breadcrumbs = [
 
   .lede,
   .status-play,
+  .status-reviewed,
+  .note-date,
   .card p {
     color: var(--color-text-muted);
+  }
+
+  .status-reviewed,
+  .note-date {
+    margin: 0;
+    font-size: var(--text-sm);
+  }
+
+  .note-date {
+    margin-bottom: var(--space-3);
   }
 
   .lede {

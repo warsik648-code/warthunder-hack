@@ -4,9 +4,30 @@ const WT = en('War Thunder');
 const WTH = en('War Thunder Hacks');
 
 export const homeSeoHe = {
-  title: `צ'יטים ל-${WT} | ${en('Aimbot')}, ${en('ESP')} ו-${en('Radar')} | ${WTH}`,
-  description: `צ'יטים ל-${WT} עם ${en('Aimbot')}, ${en('ESP')} ו-${en('Radar')} שאפשר לכוון. ל-${en('PC')} ולקונסולות.`,
+  title: `צ'יטים ל-${WT} עם ${en('ESP')}, ${en('Aimbot')} ו-${en('Radar')}`,
+  description: `${WTH} הוא צ'יט ל-${WT} עם ${en('ESP')}, ${en('Aimbot')}, ${en('Radar')} ו-${en('Wallhack')} שאפשר לכוון. בדקו פיצ'רים, תאימות ואיך מקבלים גישה לפני הקנייה.`,
 };
+
+export const websiteUpdateHe = {
+  id: 'website-update',
+  eyebrow: 'תחזוקה',
+  h2: 'עדכון אחרון באתר',
+  dateIso: '2026-11-29',
+  dateLabel: '29 בנובמבר 2026',
+  intro:
+    'ההערה הזו מתעדת עדכון לאתר ולתיעוד שפורסם ב-29 בנובמבר 2026. מדובר בעמודים שאתם קוראים — לא בטענה שקליינט המשחק או הבילד של הצ\'יט השתנו בתאריך הזה.',
+  bullets: [
+    'יישרנו את ניסוח המוצר כך שפיצ\'רים, שלבי רכישה ותאימות ייקראו באופן עקבי יותר בכל העמוד.',
+    'ריככנו ניסוחי שיווק חוזרים והסרנו ניסוח ב-FAQ שנועד רק לרדוף וריאציות חיפוש.',
+    'החלפנו חותמות תאריך אוטומטיות בדף הסטטוס בהערות תחזוקה קבועות ועריכתיות.',
+    'סקרנו כותרות, תיאורים ונתונים מובנים כדי שיתאימו לתוכן הנראה.',
+    'יעדי הרכישה ופרמטרי המעקב נשארו ללא שינוי.',
+  ],
+  reviewNote:
+    'אנחנו סוקרים את העמודים האלה כשניסוח המוצר, תהליך הסטטוס או מבנה האתר צריכים עדכון כנה. תאריכים באתר משתנים רק כשהטקסט שפורסם משתנה.',
+  statusLinkLabel: 'בדקו סטטוס זיהוי נוכחי',
+  statusHref: '/he/undetected/',
+} as const;
 
 export const homeHeroHe = {
   h1: `צ'יטים ל-${WT} – ${en('Aimbot')}, ${en('ESP')} ועוד`,
@@ -31,7 +52,7 @@ export const homeChromeHe = {
   startHeading: 'איך מתחילים',
   compatibilityEyebrow: 'על מה זה רץ',
   compatibilityHeading: 'תאימות',
-  compatibilityCopy: `${WTH} רץ על ${WT} ב-${en('PC')} ובקונסולות. מקלדת, עכבר ושולטים. רישיון עדכני מול הקליינט הרשמי.`,
+  compatibilityCopy: `${WTH} רץ על ${WT} ב-${en('Windows PC')}, ${en('PlayStation')} ו-${en('Xbox')}. מקלדת, עכבר ושולטים. רישיון עדכני מול הקליינט הרשמי.`,
   compatibilityCaption: `תאימות ${WTH}`,
   faqEyebrow: 'שאלות',
   faqHeading: `שאלות על צ'יטים ל-${WT}`,
@@ -43,8 +64,10 @@ export const homeChromeHe = {
 
 export const benefitsHe = [
   {
-    title: 'לא מזוהה כרגע',
-    body: `סטטוס קודם, קרב אחר כך. ${WTH} מוצע כצ'יט ל-${WT} שלא מזוהה כרגע, בלי באן, ל-${en('PC')} ולקונסולות.`,
+    title: 'סטטוס לפני שנכנסים לקרב',
+    body: `${WTH} מוצע כלא מזוהה, בלי באן ובטוח לקליינט החי. אחרי ${en('Patch')} בודקים את דף הסטטוס לפני קרב.`,
+    href: '/he/undetected/',
+    linkLabel: 'פתחו סטטוס זיהוי',
   },
   {
     title: "פיצ'רים שאפשר לכוון",
@@ -123,8 +146,8 @@ export const featureDeepDivesHe = [
 
 export const reasonsHe = [
   {
-    title: 'לא מזוהה כרגע',
-    body: `${WTH} מתוחזק כצ'יט ל-${WT} שלא מזוהה כרגע, בלי באן. הסטטוס נבדק לפני קרב — זה לא משפט שיווקי בקופה.`,
+    title: 'בנוי סביב סטטוס חי',
+    body: `סיכון זיהוי משתנה אחרי עדכון קליינט, ${en('BattlEye')} או ${en('Viking')}. דף הסטטוס הוא חלק מתהליך המוצר, לא סלוגן בקופה.`,
   },
   {
     title: "רישיון אחד, כל הפיצ'רים",
@@ -135,17 +158,17 @@ export const reasonsHe = [
     body: `כש-${en('Gaijin')} מוציאים ${en('Update')} ל-${WT}, יש ${en('rebuild')}. לא צריך לחפש ${en('injector')} בפורום כל יום שני.`,
   },
   {
-    title: 'קונים פה, יש תמיכה',
+    title: 'מסירה דיגיטלית אחרי תשלום',
     body: `הכל דיגיטלי. אחרי תשלום מקבלים רישיון למייל. אם משהו לא יושב עם הקליינט אחרי ${en('Patch')}, כותבים לתמיכה עם המייל של ההזמנה.`,
   },
 ] as const;
 
 export const requirementsHe = [
-  { label: 'פלטפורמה', value: `${en('PC')} וקונסולות` },
+  { label: 'פלטפורמה', value: `${en('Windows PC')}, ${en('PlayStation')} ו-${en('Xbox')}` },
   { label: 'משחק', value: `${WT} (קליינט רשמי)` },
-  { label: 'מצבים', value: `${en('Arcade')}, ${en('Realistic')}, ${en('Simulator')}` },
+  { label: 'מצבים', value: 'קרבות קרקע, אוויר וים' },
   { label: 'קלט', value: 'מקלדת, עכבר ושולטים' },
-  { label: 'סטטוס', value: 'לא מזוהה כרגע' },
+  { label: 'סטטוס', value: 'בודקים /he/undetected/ לפני קרב' },
 ] as const;
 
 export const accessStepsHe = [
@@ -166,11 +189,7 @@ export const accessStepsHe = [
 export const faqsHe = [
   {
     question: `מה זה ${WTH}?`,
-    answer: `${WTH} זה צ'יט ל-${WT} ל-${en('PC')} ולקונסולות. הכל בחבילה אחת: ${en('ESP')}, ${en('Aimbot')}, ${en('Radar')} ו-${en('Wallhack')}. כרגע זה לא מזוהה, בלי באן, על הקליינט החי.`,
-  },
-  {
-    question: `צ'יטים ל-${WT} או האקים — יש הבדל?`,
-    answer: `מחפשים את שניהם. זה אותו מוצר. ${WTH} זה צ'יט ל-${WT} עם ${en('ESP')}, ${en('Aimbot')}, ${en('Radar')} ו-${en('Wallhack')} — לא מהדורה נפרדת ל"האקים".`,
+    answer: `${WTH} זה צ'יט ל-${WT} ל-${en('PC')} ולקונסולות. הכל בחבילה אחת: ${en('ESP')}, ${en('Aimbot')}, ${en('Radar')} ו-${en('Wallhack')} על הקליינט החי.`,
   },
   {
     question: `יש ${en('Aimbot')}, ${en('ESP')}, ${en('Radar')} ו-${en('Wallhack')}?`,
@@ -181,23 +200,15 @@ export const faqsHe = [
     answer: `כן. טנקים, מטוסים וספינות — אותו רישיון. לא בנוי רק ל-${en('lineup')} אחד.`,
   },
   {
-    question: 'זה לא מזוהה? אפשר לקבל באן?',
-    answer: `כרגע זה מוצע כלא מזוהה, בלי באן. רצים על הבילד העדכני, לפי מה שמגיע עם הרישיון, ובלי לערבב כלים לא מוכרים. אחרי ${en('Patch')} בודקים סטטוס לפני קרב.`,
+    question: 'איך מתייחסים לסטטוס הזיהוי?',
+    answer: `${WTH} מוצע כלא מזוהה, בלי באן ובטוח כשהסטטוס ירוק. רצים על הבילד העדכני, לפי מה שמגיע עם הרישיון, בודקים סטטוס אחרי ${en('Patch')}, ובלי לערבב כלים לא מוכרים.`,
   },
   {
     question: 'על מה זה רץ?',
-    answer: `${en('PC')} וקונסולות, כולל ${en('PlayStation')} ו-${en('Xbox')}, על הקליינט הרשמי של ${WT}. מקלדת, עכבר ושולטים.`,
+    answer: `${en('Windows PC')}, ${en('PlayStation')} ו-${en('Xbox')}, על הקליינט הרשמי של ${WT}. מקלדת, עכבר ושולטים.`,
   },
   {
     question: 'איך קונים?',
     answer: `קנו עכשיו, משלמים, ומקבלים רישיון למייל. אחר כך מפעילים ${WTH} ונכנסים ל-${WT}.`,
-  },
-  {
-    question: `זה עובד אחרי כל ${en('Patch')} של ${WT}?`,
-    answer: `אחרי ${en('Patch')} של ${WT}, ${en('BattlEye')} או ${en('Viking')} יכול להיות ${en('rebuild')}. בודקים את דף הסטטוס לפני שנכנסים לקרב. רישיון חודשי או ${en('lifetime')} מקבל ${en('rebuild')} כל עוד הוא פעיל.`,
-  },
-  {
-    question: 'איך אני בודק את הסטטוס?',
-    answer: `בדף סטטוס הזיהוי. אם כתוב שלא מזוהה כרגע — אפשר להיכנס לקרב. אם יש ${en('rebuild')} — חכו להודעה הבאה.`,
   },
 ];

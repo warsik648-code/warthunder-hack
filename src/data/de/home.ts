@@ -1,8 +1,29 @@
 export const homeSeoDe = {
-  title: 'Cheats für War Thunder | ESP, Aimbot und Radar | War Thunder Hacks',
+  title: 'Cheats für War Thunder mit ESP, Aimbot und Radar',
   description:
-    'War Thunder Hacks: Cheats für War Thunder mit einstellbarem ESP, Aimbot und Radar. Overlay-Funktionen für PC und Konsolen anpassen.',
+    'War Thunder Hacks ist Cheat-Software für War Thunder mit einstellbarem ESP, Aimbot, Radar und Wallhack. Prüfe Funktionen, Kompatibilität und Zugang vor dem Kauf.',
 };
+
+export const websiteUpdateDe = {
+  id: 'website-update',
+  eyebrow: 'Wartung',
+  h2: 'Aktuelles Website-Update',
+  dateIso: '2026-11-29',
+  dateLabel: '29. November 2026',
+  intro:
+    'Diese Notiz dokumentiert ein Website- und Dokumentations-Update vom 29. November 2026. Es geht um die Seiten, die du liest — nicht um die Behauptung, dass sich Spielclient oder Cheat-Build an diesem Tag geändert haben.',
+  bullets: [
+    'Produkttexte so geklärt, dass Funktionen, Kaufschritte und Kompatibilität auf der Seite konsistenter lesbar sind.',
+    'Wiederholte Marketingformulierungen entschärft und FAQ-Text entfernt, der nur Suchvarianten jagen sollte.',
+    'Automatische „heute“-Datumsstempel auf der Statusseite durch feste redaktionelle Wartungsnotizen ersetzt.',
+    'Titel, Beschreibungen und strukturierte Daten geprüft, damit sie dem sichtbaren Inhalt entsprechen.',
+    'Kaufziele und Tracking-Parameter unverändert gelassen.',
+  ],
+  reviewNote:
+    'Wir prüfen diese Seiten, wenn Produkttext, Statusprozess oder Seitenstruktur ein ehrliches Update brauchen. Daten auf dieser Website ändern sich nur, wenn sich der veröffentlichte Text ändert.',
+  statusLinkLabel: 'Aktuellen unerkannt-Status prüfen',
+  statusHref: '/de/undetected/',
+} as const;
 
 export const homeHeroDe = {
   h1: 'Cheats für War Thunder',
@@ -29,7 +50,7 @@ export const homeChromeDe = {
   compatibilityEyebrow: 'Voraussetzungen',
   compatibilityHeading: 'Kompatibilität',
   compatibilityCopy:
-    'War Thunder Hacks unterstützt War Thunder auf PC und Konsolen. Tastatur, Maus und Controller werden unterstützt. Nutze die aktuelle Lizenz mit dem offiziellen Client.',
+    'War Thunder Hacks unterstützt War Thunder auf Windows PC, PlayStation und Xbox. Tastatur, Maus und Controller werden unterstützt. Nutze die aktuelle Lizenz mit dem offiziellen Client.',
   compatibilityCaption: 'Kompatibilität von War Thunder Hacks',
   faqEyebrow: 'Support',
   faqHeading: 'FAQ zu Cheats für War Thunder',
@@ -37,15 +58,17 @@ export const homeChromeDe = {
     'Diese Antworten entsprechen dem, was heute mit dem Produkt ausgeliefert wird. Wenn deine Client-Version neuer ist als dein Installer, schreib dem Support mit der E-Mail deiner Bestellung.',
   closeHeading: 'Overlay holen',
   closeCopy:
-    'Eine Lizenz für ESP, Zielhilfe, Radar und Wallhack. Unerkannt, ohne Ban und sicher für den Windows-Client.',
+    'Eine Lizenz für ESP, Zielhilfe, Radar und Wallhack. Unerkannt, ohne Ban und sicher für War Thunder auf Windows PC, PlayStation und Xbox. Nach einem Patch Status prüfen, dann spielen.',
   heroAlt:
     'Schwerer Bomber über den Wolken bei Sonnenuntergang, mit einer fernen Explosion am Horizont',
 } as const;
 
 export const benefitsDe = [
   {
-    title: 'Unerkannt, ohne Ban und sicher',
-    body: 'Der Status gilt als Produktanforderung. War Thunder Hacks wird als unerkannt bleibende, banfreie und sichere Cheat-Software für War Thunder auf PC und Konsolen angeboten.',
+    title: 'Status vor der Warteschlange',
+    body: 'War Thunder Hacks wird als unerkannt, ohne Ban und sicher für den laufenden Client angeboten. Nach einem Patch die Statusseite prüfen, bevor du ins Gefecht gehst.',
+    href: '/de/undetected/',
+    linkLabel: 'Unerkannt-Status öffnen',
   },
   {
     title: 'Einstellbare Overlay-Funktionen',
@@ -124,8 +147,8 @@ export const featureDeepDivesDe = [
 
 export const reasonsDe = [
   {
-    title: 'Unerkannt, ohne Ban und sicher',
-    body: 'War Thunder Hacks wird als unerkannt bleibende, banfreie und sichere Cheat-Software für War Thunder gebaut und gepflegt. Der Status ist eine Produktanforderung, kein Slogan auf der Kaufseite.',
+    title: 'Um den Live-Status herum gebaut',
+    body: 'Das Erkennungsrisiko ändert sich nach Client-, BattlEye- oder Viking-Updates. Behandle die Statusseite als Teil des Produkts, nicht als Checkout-Slogan.',
   },
   {
     title: 'Eine Lizenz, alle Cheat-Funktionen',
@@ -136,17 +159,17 @@ export const reasonsDe = [
     body: 'Wenn War Thunder eine Client-Änderung ausliefert, wird War Thunder Hacks daran angepasst. Du musst nicht jeden Montag einen neuen Injector oder einen zufälligen Foren-Build suchen.',
   },
   {
-    title: 'Direkter Kauf und Support',
+    title: 'Digitale Lieferung nach dem Checkout',
     body: 'Der Zugang ist digital. Nach der Zahlung erhältst du die Lizenzdaten und kannst dem Support mit der Bestellung schreiben, wenn das Setup nicht zum aktuellen Client passt.',
   },
 ] as const;
 
 export const requirementsDe = [
-  { label: 'Plattform', value: 'PC und Konsolen' },
+  { label: 'Plattform', value: 'Windows PC, PlayStation und Xbox' },
   { label: 'Spiel', value: 'Offizieller War Thunder Client' },
   { label: 'Modi', value: 'Boden-, Luft- und Seegefechte' },
   { label: 'Eingabe', value: 'Tastatur, Maus und Controller' },
-  { label: 'Status', value: 'Unerkannt, ohne Ban und sicher' },
+  { label: 'Status', value: 'Vor der Warteschlange /de/undetected/ prüfen' },
 ] as const;
 
 export const accessStepsDe = [
@@ -168,12 +191,7 @@ export const faqsDe = [
   {
     question: 'Was ist War Thunder Hacks?',
     answer:
-      'War Thunder Hacks ist Cheat-Software für War Thunder auf PC und Konsolen. Es ist ein einzelnes Overlay-Paket mit ESP, Aimbot, Radar und Wallhack, angeboten als unerkannt, ohne Ban und sicher für den laufenden Spielclient.',
-  },
-  {
-    question: 'Sind das Cheats für War Thunder oder Hacks für War Thunder?',
-    answer:
-      'Leute suchen beide Formulierungen. War Thunder Hacks ist in beiden Fällen dasselbe Produkt: ein gepflegtes Cheat-Overlay für War Thunder, keine separate „Hacks“-Ausgabe. Die Module sind ESP, Aimbot, Radar und Wallhack.',
+      'War Thunder Hacks ist Cheat-Software für War Thunder auf PC und Konsolen. Es ist ein einzelnes Overlay-Paket mit ESP, Aimbot, Radar und Wallhack für den laufenden Spielclient.',
   },
   {
     question: 'Enthält War Thunder Hacks ESP, Aimbot, Radar und Wallhack?',
@@ -186,18 +204,18 @@ export const faqsDe = [
       'Ja. War Thunder Hacks ist auf den Combined-Arms-Ablauf von War Thunder ausgelegt — Panzer, Flugzeuge und Schiffe — und nicht auf eine einzelne Fahrzeugklasse.',
   },
   {
-    question: 'Ist War Thunder Hacks unerkannt, ohne Ban und sicher?',
+    question: 'Wie soll ich den unerkannt-Status behandeln?',
     answer:
-      'Ja. War Thunder Hacks wird als unerkannt bleibende, banfreie und sichere Cheats für War Thunder angeboten. Nutze den aktuellen Build, folge den Setup-Hinweisen, die mit deiner Lizenz kommen, und mische keine unbekannten Drittanbieter-Tools darunter.',
+      'War Thunder Hacks wird als unerkannt, ohne Ban und sicher angeboten, wenn der Status grün ist. Nutze den aktuellen Build, folge den Setup-Hinweisen deiner Lizenz, prüfe die Statusseite nach einem Patch und mische keine unbekannten Drittanbieter-Tools darunter.',
   },
   {
     question: 'Was sind die Systemvoraussetzungen?',
     answer:
-      'PC und Konsolen, einschließlich PlayStation und Xbox, plus der offizielle War Thunder Client. Tastatur, Maus und Controller werden unterstützt.',
+      'Windows PC, PlayStation und Xbox plus der offizielle War Thunder Client. Tastatur, Maus und Controller werden unterstützt.',
   },
   {
     question: 'Wie bekomme ich Zugang?',
     answer:
-      'Nutze Zugang holen, um den Checkout abzuschließen. Die Lizenzdaten werden digital geliefert, nachdem die Zahlung bestätigt ist. Danach War Thunder Hacks und War Thunder starten.',
+      'Nutze Jetzt kaufen, um den Checkout abzuschließen. Die Lizenzdaten werden digital geliefert, nachdem die Zahlung bestätigt ist. Danach War Thunder Hacks und War Thunder starten.',
   },
 ] as const;
